@@ -7,7 +7,7 @@ Si l'on prend un exemple simple, une façade est comparable à une borne de comm
 
 En java, une implémentation concrète ressemble à ça : 
 
-'' '
+'''Java
 // Sous-systèmes
 class UnSteak {
     public void cuire() {...}
@@ -31,6 +31,6 @@ class PlatFaçade {
 }
 PlatFaçade plat = new PlatFaçade("steak","oeuf");
 plat.faireplat();
-' ''
+
 
 *[Source](https://refactoring.guru/fr/design-patterns/facade/java/example)*

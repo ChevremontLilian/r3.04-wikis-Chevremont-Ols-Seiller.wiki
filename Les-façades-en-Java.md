@@ -1,6 +1,3 @@
-**❤️William❤️**
-- my love forever
-
 Une [façade](https://fr.wikipedia.org/wiki/Fa%C3%A7ade_(patron_de_conception)) en Java est par définition "un **patron de conception structurel** qui fournit une **interface simplifiée** à un **sous système complexe**" . Une façade peut servir ainsi à cacher la **complexité** d'un système pour en simplifier l'usage, et doit **utiliser les différentes classes du sous système** dans le bon ordre. La personne utilisant l'interface **ne doit pas gérer les détails internes**, et **n'est pas un composant du sous système**. En clair, une façade **ne remplace pas un sous système** mais vise à **orchestrer son execution**.
 
 Si l'on prend un exemple simple, une façade est comparable à une borne de commande dans un fast-food : elle simplifie le fait de passer une commande, mais ce n'est pas la borne qui cuisine la commande. 
@@ -17,7 +14,7 @@ class UnOeuf {
 }
 
 // Façade
-class PlatFaçade {
+class PlatFacade {
     private UnOeuf oeuf;
     private UnSteak steak;
     public PlatFaçade (String lesteak, String loeuf) {
@@ -29,7 +26,7 @@ class PlatFaçade {
       steak.cuire();
   }
 }
-PlatFaçade plat = new PlatFaçade("steak","oeuf");
+PlatFacade plat = new PlatFacade("steak","oeuf");
 plat.faireplat();
 ```
 

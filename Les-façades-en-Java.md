@@ -7,6 +7,17 @@ Conséquemment, une facade en elle même **ne doit normalement pas porter de log
 Si l'on prend un exemple simple, une façade est comparable à une borne de commande dans un fast-food : elle simplifie le fait de passer une commande, mais **ce n'est pas la borne qui cuisine la commande**. Le client utilise la façade (ici la borne) au lieu d'aller en cuisine demander à chaque employé les différentes parties de sa commande (burger, frites, glaces..). 
 Grâce à la façade (toujours la borne) le client **ne va pas en cuisine** (et ne doit d'ailleurs pas y entrer) pour commander et commande ce qu'il veut si il le peut. De plus, la borne lui propose des toppings pour glace que si il commande une glace (elle fait **la bonne chose au bon moment**).
 
+## Resumé
+
+Une façade en java doit : 
+* simplifier un système 
+* protéger le sous système 
+* utiliser les classes du sous système (au bon moment) et les centraliser
+
+elle ne doit pas : 
+* remplacer un sous système
+* porter un logique métier lourde (elle doit principalement en utiliser et non en implémenter)
+
 En java, une implémentation de façade concrète ressemble à ça : 
 
 ```Java

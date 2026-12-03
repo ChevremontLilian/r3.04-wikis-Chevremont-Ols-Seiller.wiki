@@ -5,4 +5,32 @@ Une [façade](https://fr.wikipedia.org/wiki/Fa%C3%A7ade_(patron_de_conception)) 
 
 Si l'on prend un exemple simple, une façade est comparable à une borne de commande dans un fast-food : elle simplifie le fait de passer une commande, mais ce n'est pas la borne qui cuisine la commande. 
 
+En java, une implémentation concrète ressemble à ça : 
+
+'''
+// Sous-systèmes
+class UnSteak {
+    public void cuire() {...}
+}
+class UnOeuf {
+    public void cuire() {...}
+}
+
+// Façade
+class PlatFaçade {
+    private UnOeuf oeuf;
+    private UnSteak steak;
+    public PlatFaçade (String lesteak, String loeuf) {
+      oeuf = new UnOeuf(loeuf);
+      steak = new UnSteak(lesteak);
+  }
+    public void faireplat() {
+      oeuf.cuire();
+      steak.cuire();
+  }
+}
+PlatFaçade plat = new PlatFaçade("steak","oeuf");
+plat.faireplat();
+'''
+
 *[Source](https://refactoring.guru/fr/design-patterns/facade/java/example)*
